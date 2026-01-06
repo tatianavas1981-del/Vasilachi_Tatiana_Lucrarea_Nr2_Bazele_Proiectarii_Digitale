@@ -1,0 +1,78 @@
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f6f6f6;
+      padding: 30px;
+      color: #222;
+    }
+
+    .card {
+      width: 520px;
+      background: #fff;
+      border: 1px solid #ddd;
+      padding: 18px;
+    }
+
+    h2 {
+      margin: 0 0 14px 0;
+      font-size: 18px;
+      font-weight: bold;
+    }
+
+    .row {
+      margin-bottom: 12px;
+    }
+
+    label {
+      display: inline-block;
+      width: 120px;
+      vertical-align: top;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    input[type="date"],
+    textarea,
+    select {
+      width: 320px;
+      padding: 6px;
+      border: 1px solid #bbb;
+      box-sizing: border-box;
+    }
+
+    textarea {
+      height: 130px;
+      resize: both;
+    }
+
+    .gender {
+      display: inline-block;
+      width: 320px;
+    }
+
+    .gender input {
+      margin-left: 0;
+      margin-right: 6px;
+    }
+
+    .gender span {
+      margin-right: 14px;
+    }
+
+    .small {
+      font-size: 12px;
+      color: #666;
+      margin-left: 120px;
+      margin-top: 6px;
+    }
+
+    button {
+      padding: 6px 14px;
+      border: 1px solid #999;
+      background: #eee;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #e2e2e2;
+    }
